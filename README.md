@@ -15,6 +15,7 @@
 | [0344-reverse-string](https://github.com/tanishq-2004/DSA/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/tanishq-2004/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/tanishq-2004/DSA/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/tanishq-2004/DSA/tree/master/0844-backspace-string-compare) |
 | [1019-squares-of-a-sorted-array](https://github.com/tanishq-2004/DSA/tree/master/1019-squares-of-a-sorted-array) |
 ## String
 |  |
@@ -29,6 +30,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/tanishq-2004/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/tanishq-2004/DSA/tree/master/0567-permutation-in-string) |
 | [0782-jewels-and-stones](https://github.com/tanishq-2004/DSA/tree/master/0782-jewels-and-stones) |
+| [0844-backspace-string-compare](https://github.com/tanishq-2004/DSA/tree/master/0844-backspace-string-compare) |
 | [1297-maximum-number-of-balloons](https://github.com/tanishq-2004/DSA/tree/master/1297-maximum-number-of-balloons) |
 ## Array
 |  |
@@ -147,6 +149,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/tanishq-2004/DSA/tree/master/0844-backspace-string-compare) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/tanishq-2004/DSA/tree/master/2324-find-triangular-sum-of-an-array) |
 ## Combinatorics
 |  |
@@ -161,4 +164,8 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/tanishq-2004/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/tanishq-2004/DSA/tree/master/0141-linked-list-cycle) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/tanishq-2004/DSA/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
